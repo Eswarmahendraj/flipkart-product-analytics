@@ -95,7 +95,7 @@ flipkart-product-analytics/
 
 ```bash
 # Clone the repo
-git clone https://github.com/Mahieee/flipkart-product-analytics.git
+git clone https://github.com/Eswarmahendraj/flipkart-product-analytics.git
 cd flipkart-product-analytics
 
 # Install dependencies
@@ -130,7 +130,7 @@ python flipkart_analysis.py
 
 **Eswar Mahendra Jakkamsetti**  
 Senior Data Analyst | SQL · Python · Power BI · Tableau  
-📧 eswarmahendraj@gmail.com | 🐙 [github.com/Mahieee](https://github.com/Mahieee)
+📧 eswarmahendraj@gmail.com | 🐙 [github.com/Eswarmahendraj](https://github.com/Eswarmahendraj)
 
 ---
 
